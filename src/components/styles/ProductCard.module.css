@@ -1,0 +1,10 @@
+.inStock {
+  border: 2px solid green;
+  background-color: #f0fff0;
+}
+
+.outOfStock {
+  border: 2px solid red;
+  background-color: #fff0f0;
+  opacity: 0.6;
+}
